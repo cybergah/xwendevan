@@ -121,6 +121,10 @@ Depo, ses modellerini (255 MB) ve OCR verisini içerir; klonlama bu yüzden büy
 | [jump3r](https://github.com/Sciss/jump3r) (LAME) — MP3 | LGPL-2.1 |
 | [Tesseract4Android](https://github.com/adaptech-cz/Tesseract4Android) — OCR | Apache-2.0 |
 
+## 💬 Topluluk
+
+Soru, fikir ya da katkı için **[Cybergah Lab](https://t.me/cybergahlab)** Telegram grubuna gel: OSINT, siber güvenlik, gizlilik ve kendi bilgisayarında çalışan yapay zekâ üzerine konuşan Türkçe bir topluluk. Kürtçe bölümü de var.
+
 ## Lisans
 
 Xwendevan özgür yazılımdır. espeak-ng bileşeni GPL-3.0 olduğu için uygulamanın
