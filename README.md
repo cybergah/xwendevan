@@ -11,7 +11,6 @@ Kurmancî · Türkçe · English · العربية
 
 Bir [**Cybergah**](https://cybergah.com/tr/) çalışması
 
-[![Sürüm](https://img.shields.io/github/v/release/cybergah/xwendevan?label=s%C3%BCr%C3%BCm)](https://github.com/cybergah/xwendevan/releases/latest)
 [![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-red)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-red)](#kurulum)
 [![Build](https://github.com/cybergah/xwendevan/actions/workflows/release.yml/badge.svg)](https://github.com/cybergah/xwendevan/actions/workflows/release.yml)
@@ -55,8 +54,11 @@ başka seçenek yok.
 
 ## Kurulum
 
-[**Releases**](https://github.com/cybergah/xwendevan/releases/latest)
-sayfasından telefonunuza uygun APK'yı indirin:
+> Hazır APK henüz yayınlanmadı, ilk sürüm hazırlanıyor. O zamana kadar uygulamayı
+> [kaynaktan derleyerek](#kaynaktan-derleme) kurabilirsiniz. Sürüm çıkınca
+> [Releases](https://github.com/cybergah/xwendevan/releases) sayfasında olacak.
+
+Sürüm çıktığında telefonunuza uygun APK'yı seçin:
 
 | Dosya | Kimin için |
 |---|---|
