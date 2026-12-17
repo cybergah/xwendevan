@@ -11,7 +11,7 @@ Kurmanji · Turkish · English · Arabic
 
 A [**Cybergah**](https://cybergah.com/) project · [Türkçe](README.md)
 
-[![Release](https://img.shields.io/github/v/release/cybergah8-lang/xwendevan?label=release)](https://github.com/cybergah8-lang/xwendevan/releases/latest)
+[![Release](https://img.shields.io/github/v/release/cybergah/xwendevan?label=release)](https://github.com/cybergah/xwendevan/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL--3.0-red)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-red)](#install)
 
@@ -52,7 +52,7 @@ has no other Kurdish option.
 ## Install
 
 Download the APK for your phone from the
-[**Releases**](https://github.com/cybergah8-lang/xwendevan/releases/latest) page:
+[**Releases**](https://github.com/cybergah/xwendevan/releases/latest) page:
 
 | File | For |
 |---|---|

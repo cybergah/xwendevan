@@ -11,7 +11,7 @@ Kurmancî · Türkçe · English · العربية
 
 Bir [**Cybergah**](https://cybergah.com/tr/) çalışması
 
-[![Sürüm](https://img.shields.io/github/v/release/cybergah8-lang/xwendevan?label=s%C3%BCr%C3%BCm)](https://github.com/cybergah8-lang/xwendevan/releases/latest)
+[![Sürüm](https://img.shields.io/github/v/release/cybergah/xwendevan?label=s%C3%BCr%C3%BCm)](https://github.com/cybergah/xwendevan/releases/latest)
 [![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-red)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-red)](#kurulum)
 [![Build](https://github.com/cybergah/xwendevan/actions/workflows/release.yml/badge.svg)](https://github.com/cybergah/xwendevan/actions/workflows/release.yml)
@@ -54,7 +54,7 @@ başka seçenek yok.
 
 ## Kurulum
 
-[**Releases**](https://github.com/cybergah8-lang/xwendevan/releases/latest)
+[**Releases**](https://github.com/cybergah/xwendevan/releases/latest)
 sayfasından telefonunuza uygun APK'yı indirin:
 
 | Dosya | Kimin için |
@@ -98,7 +98,7 @@ yazmaktır.
 ## Kaynaktan derleme
 
 ```bash
-git clone https://github.com/cybergah8-lang/xwendevan.git
+git clone https://github.com/cybergah/xwendevan.git
 cd xwendevan
 ./gradlew :app:assembleRelease
 ```
@@ -145,7 +145,7 @@ satılamaz; eğitim, erişilebilirlik ve kişisel kullanım serbesttir.
 
 Kurmancî ses modelinin verisi yalnızca 2,7 saat — daha fazla kayıtla model
 belirgin biçimde iyileşir. Ses kaydı, çeviri düzeltmesi, hata bildirimi ve kod
-katkısı için [issue açın](https://github.com/cybergah8-lang/xwendevan/issues).
+katkısı için [issue açın](https://github.com/cybergah/xwendevan/issues).
 
 ---
 

@@ -1,6 +1,6 @@
 # GitHub — yayın ve güncelleme adımları
 
-Depo: <https://github.com/cybergah8-lang/xwendevan>
+Depo: <https://github.com/cybergah/xwendevan>
 
 İlk yayın yapıldı: kod gönderildi, `v1.5.0` etiketi atıldı, APK'lar Release'e
 yüklendi. Aşağıdakiler sonraki güncellemeler için.
