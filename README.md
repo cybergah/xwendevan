@@ -15,6 +15,7 @@ Bir [**Cybergah**](https://cybergah.com/tr/) çalışması
 [![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-red)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-red)](#kurulum)
 [![Build](https://github.com/cybergah/xwendevan/actions/workflows/release.yml/badge.svg)](https://github.com/cybergah/xwendevan/actions/workflows/release.yml)
+[![Telegram: Cybergah Lab](https://img.shields.io/badge/Telegram-Cybergah%20Lab-26A5E4?logo=telegram&logoColor=white)](https://t.me/cybergahlab)
 
 </div>
 
