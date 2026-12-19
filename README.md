@@ -54,11 +54,8 @@ başka seçenek yok.
 
 ## Kurulum
 
-> Hazır APK henüz yayınlanmadı, ilk sürüm hazırlanıyor. O zamana kadar uygulamayı
-> [kaynaktan derleyerek](#kaynaktan-derleme) kurabilirsiniz. Sürüm çıkınca
-> [Releases](https://github.com/cybergah/xwendevan/releases) sayfasında olacak.
-
-Sürüm çıktığında telefonunuza uygun APK'yı seçin:
+Hazır APK [Releases](https://github.com/cybergah/xwendevan/releases/latest)
+sayfasında. Telefonunuza uygun olanı seçin:
 
 | Dosya | Kimin için |
 |---|---|
@@ -68,7 +65,7 @@ Sürüm çıktığında telefonunuza uygun APK'yı seçin:
 APK'yı açın, "bilinmeyen kaynak" uyarısında izin verin. Kabloyla:
 
 ```bash
-adb install -r Xwendevan-1.5-arm64-v8a.apk
+adb install -r Xwendevan-1.5.1-arm64-v8a.apk
 ```
 
 > APK'lar ~320 MB: dört ses modeli ve OCR verisi içeridedir. Sonrasında

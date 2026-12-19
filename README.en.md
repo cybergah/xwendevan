@@ -50,11 +50,8 @@ has no other Kurdish option.
 
 ## Install
 
-> No ready-made APK has been published yet, the first release is being prepared.
-> Until then you can [build it from source](#build-from-source). Once it is out it
-> will be on the [Releases](https://github.com/cybergah/xwendevan/releases) page.
-
-When the release is out, pick the APK for your phone:
+Ready-made APKs are on the [Releases](https://github.com/cybergah/xwendevan/releases/latest)
+page. Pick the one for your phone:
 
 | File | For |
 |---|---|
@@ -64,7 +61,7 @@ When the release is out, pick the APK for your phone:
 Open the APK and allow installs from unknown sources. Over USB:
 
 ```bash
-adb install -r Xwendevan-1.5-arm64-v8a.apk
+adb install -r Xwendevan-1.5.1-arm64-v8a.apk
 ```
 
 > The APKs are ~320 MB because four voice models and the OCR data are bundled.
