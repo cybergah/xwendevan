@@ -2,6 +2,11 @@
 
 Sürüm numaraları `app/build.gradle.kts` içindeki `versionName` ile aynıdır.
 
+## 1.5.1 — 2026-12-19
+
+- İlk yayımlanan APK: 1.5 ile aynı uygulama, proje anahtarıyla imzalı.
+  Sonraki güncellemeler bunun üstüne kurulur.
+
 ## 1.5 — 2026-09-10
 
 **Okuma kolaylıkları**
